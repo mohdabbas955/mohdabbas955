@@ -15,8 +15,8 @@
 
 - 🎓 B.Tech in Computer Engineering from **Aligarh Muslim University (AMU)**, India.
 - 📊 Interested in **Statistics, Data Science, Machine Learning and Artificial Intelligence**.
-- 🏆 Qualified **GATE 2026 CS** with a score of **663 (99.18 percentile)**.
-- 🏆 Qualified **GATE 2024 DA** with a score of **551 (96.43 percentile)**.
+- 🏆 Qualified **GATE Computer Science and Information Technology (CS) 2026** with a **99.18 percentile** among **211,020 candidate**.
+- 🏆 **GATE Data Science and Artificial Intelligence (DA) 2024** with a **96.43 percentile** among **39,210 candidates** 
 - 🔬 Interested in statistical learning, Bayesian statistics, predictive modelling and computational statistics.
 - 💻 Strong programming background in **C++, Python, Java and SQL**.
 - 🧮 Enjoy solving algorithmic problems and exploring mathematical foundations of computer science.
@@ -28,7 +28,6 @@
 <h3 align="left">🎓 Academic Achievements</h3>
 
 - B.Tech Computer Engineering — Aligarh Muslim University (2020–2024)
-- CPI: 8.175/10
 - GATE 2026 Computer Science: 663 | 99.18 percentile
 - GATE 2024 Data Science & Artificial Intelligence: 551 | 96.43 percentile
 
@@ -42,8 +41,8 @@
 
 <h3 align="left">📚 Research Publications</h3>
 
-- Conversational AI: A Survey — International Research Journal of Engineering and Technology (IRJET).
-- Machine Learning for Social Media-Based Disaster Monitoring — IRJET.
+- **Conversational AI: A Survey**.
+- **Machine Learning for Social Media-Based Disaster Monitoring** .
 
 <h3 align="left">🚀 Featured Projects</h3>
 
@@ -67,9 +66,6 @@
 </a>
 <a href="https://www.hackerrank.com/mohdabbas9557871" target="blank">
 <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40"/>
-</a>
-<a href="https://discord.com/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40"/>
 </a>
 </p>
 
