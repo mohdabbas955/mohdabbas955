@@ -29,8 +29,8 @@
 <h3 align="left">🎓 Academic Achievements</h3>
 
 - B.Tech Computer Engineering — Aligarh Muslim University (2020–2024)
-- GATE 2026 Computer Science: 663 | 99.18 percentile
-- GATE 2024 Data Science & Artificial Intelligence: 551 | 96.43 percentile
+- GATE 2026 Computer Science: Score = 663 | 99.18 percentile
+- GATE 2024 Data Science & Artificial Intelligence: Score = 551 | 96.43 percentile
 
 <h3 align="left">🔬 Research Interests</h3>
 
