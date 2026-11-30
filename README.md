@@ -20,6 +20,7 @@
 - 🔬 Interested in statistical learning, Bayesian statistics, predictive modelling and computational statistics.
 - 💻 Strong programming background in **C++, Python, Java and SQL**.
 - 🧮 Enjoy solving algorithmic problems and exploring mathematical foundations of computer science.
+- 🧮 Solved **800+ DSA problems** across LeetCode and GeeksforGeeks.
 - 📫 Reach me at **syedmohdabbas445@gmail.com**
 - 📄 [View My Portfolio Website](https://mohdabbas955.github.io/Personal-Portfolio/)
 
@@ -41,8 +42,13 @@
 
 <h3 align="left">📚 Research Publications</h3>
 
-- **Conversational AI: A Survey**.
-- **Machine Learning for Social Media-Based Disaster Monitoring** .
+1. **Conversational AI: A Survey**  
+   **Authors:** Yash Bhagia, Syed Mohammad Abbas, Shalendra Kumar, Shwetank Maheshwari.  
+   📄 [Read Publication (PDF)](https://www.irjet.net/archives/V11/i4/IRJET-V11I4139.pdf)
+
+2. **Machine Learning for Disaster Monitoring from Social Media: A Systematic Review of Pipelines, Benchmarks and Cross-Event Generalization**  
+   **Authors:** Syed Mohammad Abbas, Yash Bhagia, Syed Hamid Hasan.  
+   📄 [Read Publication (PDF)](https://www.irjet.net/archives/V13/i10/IRJET-V13I1026.pdf)
 
 <h3 align="left">🚀 Featured Projects</h3>
 
