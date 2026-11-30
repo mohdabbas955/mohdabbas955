@@ -21,7 +21,7 @@
 - 💻 Strong programming background in **C++, Python, Java and SQL**.
 - 🧮 Enjoy solving algorithmic problems and exploring mathematical foundations of computer science.
 - 📫 Reach me at **syedmohdabbas445@gmail.com**
-- 📄 [View My Professional Profile](https://acrobat.adobe.com/link/review?uri=urn:aaid:scds:US:0cec8279-f0a2-3320-9f19-91c6ab27b8d6)
+- 📄 [View My Portfolio Website](https://mohdabbas955.github.io/Personal-Portfolio/)
 
 <br/>
 
